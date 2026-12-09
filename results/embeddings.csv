@@ -1,0 +1,6 @@
+setup,accuracy,macro_f1
+embeddings C=1,0.736,0.679
+embeddings C=10,0.719,0.657
+embeddings C=50,0.696,0.616
+embeddings + tfidf C=1,0.773,0.72
+embeddings + tfidf C=10,0.786,0.707

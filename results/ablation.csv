@@ -1,0 +1,11 @@
+features,model,accuracy,macro_f1
+word only,LogReg,0.739,0.698
+word only,LinearSVM,0.766,0.67
+char only,LogReg,0.729,0.686
+char only,LinearSVM,0.756,0.67
+word + char,LogReg,0.749,0.704
+word + char,LinearSVM,0.789,0.695
+word + hints,LogReg,0.739,0.688
+word + hints,LinearSVM,0.769,0.672
+word + char + hints,LogReg,0.753,0.695
+word + char + hints,LinearSVM,0.786,0.693
