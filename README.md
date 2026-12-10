@@ -1,5 +1,7 @@
 # Search Intent Classifier + Keyword Clusterer
 
+**Live demo:** https://intent-classifier-bpmiyos8z6rkuuek8ftkqo.streamlit.app/
+
 Predicts **what a searcher wants** (search intent) for any keyword, and groups keywords into **topic clusters**. Combined, they give an SEO team a **content map**: for each topic, which kind of page to build.
 
 Built as an end-to-end ML/DL project: data collection, labeling, baselines, ablation, a fine-tuned DistilBERT, clustering and a Streamlit demo.
