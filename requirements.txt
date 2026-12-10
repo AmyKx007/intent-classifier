@@ -1,4 +1,9 @@
+numpy
 pandas
+scipy
 scikit-learn
 matplotlib
-joblib
+torch
+transformers
+sentence-transformers
+streamlit
