@@ -1,0 +1,13 @@
+cluster,size,top_words,examples,intent_mix
+6,1051,"loan, card, credit, home, rate, bank",credit card jumbo loan | credit card jumbo loan vs personal loan | credit card loan | home loan balance transfer,"{'informational': 0.79, 'commercial': 0.09, 'navigational': 0.08, 'transactional': 0.04}"
+4,559,"yoga, near, weight, loss, classes, bar",yoga music | yoga journal | yoga yoga planet | yoga yoga planet is real,"{'informational': 0.52, 'transactional': 0.33, 'commercial': 0.15, 'navigational': 0.01}"
+5,543,"protein, powder, weight, hai, price, kya",protein powder isolate | protein powder whole truth | protein powder homemade | protein powder homemade recipe,"{'transactional': 0.43, 'informational': 0.41, 'commercial': 0.17}"
+0,541,"dentist, near, salary, street, dental, 91",dentist ratlam | dentist open now | dentist bhopal | dentist hosur,"{'transactional': 0.67, 'informational': 0.28, 'navigational': 0.03, 'commercial': 0.02}"
+8,536,"laptop, price, ram, 2026, near, generation",laptop light | laptop speaker | laptop 2 in 1 | laptop table,"{'transactional': 0.65, 'informational': 0.25, 'commercial': 0.07, 'navigational': 0.02}"
+2,535,"vpn, download, apk, free, pc, extension",vpn update | vpn quick | vpn new | vpn link,"{'transactional': 0.36, 'informational': 0.31, 'commercial': 0.29, 'navigational': 0.04}"
+9,533,"online, courses, class, free, university, classes",online courses unitech | online courses nl | online courses reddit | online courses ju edu et login,"{'informational': 0.82, 'transactional': 0.08, 'navigational': 0.06, 'commercial': 0.03}"
+10,527,"hotels, near, hotel, star, arrondissement, paris",hotels cork | hotels shillong | hotels hassan | hotels hampi,"{'transactional': 0.79, 'informational': 0.1, 'commercial': 0.1, 'navigational': 0.01}"
+7,511,"shoes, running, men, price, women, drop",running shoes top | running shoes new | running shoes you can lift in | running shoes light,"{'transactional': 0.55, 'commercial': 0.25, 'informational': 0.16, 'navigational': 0.04}"
+3,498,"loss, weight, kg, hindi, month, diet",weight loss atta | weight loss water | weight loss water drink | weight loss lemon tea,"{'informational': 0.68, 'transactional': 0.26, 'commercial': 0.06}"
+1,478,"marketing, email, promotion, jobs, tools, 2026",email marketing nestle | email marketing wix | email marketing portfolio | email marketing gratis,"{'informational': 0.8, 'commercial': 0.12, 'transactional': 0.07, 'navigational': 0.01}"
+11,430,"crm, software, examples, free, india, list",crm software germany | crm software of a law firm | 2 crm software | crm software greece,"{'informational': 0.5, 'commercial': 0.37, 'transactional': 0.11, 'navigational': 0.02}"
