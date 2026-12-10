@@ -12,12 +12,15 @@ ADVICE = {
     "transactional": "Build a product or service landing page with a clear call to action.",
     "navigational": "The searcher wants one specific site or page (a brand or login page).",
 }
+# local model if it exists, otherwise download it from Hugging Face (used when deployed)
+MODEL_PATH = "models/distilbert-intent" if os.path.isdir("models/distilbert-intent") else "AmyKx007/intent-distilbert"
 st.set_page_config(page_title="Search Intent Classifier", layout="wide")
 
 @st.cache_resource(show_spinner="Loading models (first time takes a minute)...")
 def load_all():
-    tok = AutoTokenizer.from_pretrained("models/distilbert-intent")
-    model = AutoModelForSequenceClassification.from_pretrained("models/distilbert-intent").eval()
+    path = MODEL_PATH
+    tok = AutoTokenizer.from_pretrained(path)
+    model = AutoModelForSequenceClassification.from_pretrained(path).float().eval()
     enc = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
     kw = pd.read_csv("results/keywords_with_intent.csv")
     summ = pd.read_csv("results/cluster_summary.csv")
